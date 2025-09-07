@@ -1,0 +1,171 @@
+/* .app-container {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3367d6;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.highlight {
+  color: #ffffff;
+  background-color: #fbbf24;
+  padding: 0 5px;
+  border-radius: 3px;
+}
+
+.search-box {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: none;
+  width: 200px;
+}
+
+.history-list {
+  margin-top: 20px;
+  list-style-type: none;
+  padding: 0;
+}
+
+.history-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  border-bottom: 1px solid #ccc;
+}
+
+.time {
+  color: #64748b;
+  width: 100px;
+}
+
+.site-info {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.site-logo {
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+}
+
+.title {
+  font-weight: 500;
+}
+
+.domain {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.delete-button {
+  background: none;
+  border: none;
+  color: #c53030;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.no-history {
+  text-align: center;
+  color: #64748b;
+  font-size: 18px;
+} */
+
+
+
+.history-item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ececec;
+}
+
+.time {
+  font-size: 12px;
+  color: #475569;
+  margin-right: 16px;
+  min-width: 70px; /* keeps times aligned */
+}
+
+.logo {
+  width: 24px;
+  height: 24px;
+  margin-right: 12px;
+}
+
+.text-container {
+  display: flex;
+  align-items: center;
+  gap: 6px; /* space between title and domain */
+  flex: 1; /* take remaining width */
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #334155;
+}
+
+.domain {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  margin-left: auto; /* pushes delete button to far right */
+}
+
+.delete-icon {
+  width: 18px;
+}
+
+
+@media (max-width: 768px) {
+  .history-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .time {
+    margin-bottom: 6px;
+  }
+
+  .details {
+    margin-top: 6px;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .search-container {
+    margin-left: 0;
+    margin-top: 8px;
+    width: 100%;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+}
